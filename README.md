@@ -67,9 +67,9 @@ current_mission:
 
 A personal finance management platform designed to simplify financial tracking and decision-making.
 
-![Next.js](https://img.shields.io/badge/Next.js-1B1F24?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-1B1F24?style=flat-square&logo=typescript&logoColor=DB7440)
-![Supabase](https://img.shields.io/badge/Supabase-1B1F24?style=flat-square&logo=supabase&logoColor=DB7440)
+![Next.js](https://img.shields.io/badge/Next.js-1B1F24?style=flat-square&logo=nextdotjs&logoColor)
+![TypeScript](https://img.shields.io/badge/TypeScript-1B1F24?style=flat-square&logo=typescript&logoColor)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-1B1F24?style=flat-square&logo=cloudflare&logoColor)
 
 **[Access Application →](https://kasel.app)**
 
